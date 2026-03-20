@@ -28,12 +28,7 @@ let package = Package(
 //                "Turbo-Base64/turbob64v512.c" // AMD64
             ],
             cSettings: [
-                .define("NDEBUG"),
-                .unsafeFlags([
-                    "-falign-loops",
-                    "-fomit-frame-pointer",
-                    "-fstrict-aliasing"
-                ])
+                .define("NDEBUG")
             ]
         ),
 
